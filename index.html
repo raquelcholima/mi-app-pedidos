@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>App de Pedidos</title>
+</head>
+<body>
+
+  <h1>Mi App de Pedidos</h1>
+
+  <p>Producto:</p>
+  <input type="text" id="producto">
+
+  <p>Cantidad:</p>
+  <input type="number" id="cantidad">
+
+  <br><br>
+  <button onclick="agregarPedido()">Agregar</button>
+
+  <h2>Pedidos:</h2>
+  <ul id="lista"></ul>
+
+  <script>
+    function agregarPedido() {
+      let producto = document.getElementById("producto").value;
+      let cantidad = document.getElementById("cantidad").value;
+
+      let lista = document.getElementById("lista");
+      let item = document.createElement("li");
+
+      item.textContent = producto + " - " + cantidad;
+      lista.appendChild(item);
+    }
+  </script>
+
+</body>
+</html>
